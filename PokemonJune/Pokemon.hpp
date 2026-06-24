@@ -66,6 +66,9 @@ public:
 		return type2;
 	}
 
+	std::string GetName() {
+		return name;
+	}
 
 	// Get a Move
 
