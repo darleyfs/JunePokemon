@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PokemonJune/PokemonJune.vcxproj" Id="a6b0a2a2-caff-47c5-bd2f-6abf836a5129" />
+</Solution>
