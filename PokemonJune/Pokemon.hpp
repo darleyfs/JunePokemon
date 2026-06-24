@@ -70,6 +70,19 @@ public:
 		return name;
 	}
 
+	int GetAttack() {
+		return attack;
+	}
+
+	int GetDefense() {
+		return defense;
+	}
+
+	int GetLevel() {
+		// TODO: Update this to be a member variable
+		return 5;
+	}
+
 	// Get a Move
 
 	// Forget Move

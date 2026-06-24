@@ -142,7 +142,9 @@
     <ClCompile Include="PokemonJune.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Damage.hpp" />
     <ClInclude Include="Events.hpp" />
+    <ClInclude Include="Game.hpp" />
     <ClInclude Include="Move.hpp" />
     <ClInclude Include="Pokemon.hpp" />
     <ClInclude Include="Trainer.hpp" />

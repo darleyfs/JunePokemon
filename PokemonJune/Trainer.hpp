@@ -26,6 +26,12 @@ public:
 		return team;
 	}
 
+	void SetName(std::string _name) {
+		if (_name != "") {
+			name = _name;
+		}
+	}
+
 	bool AddPokemonToTeam(Pokemon pokemon) {
 		// Initializing a result
 		bool result = false;
