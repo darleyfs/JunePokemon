@@ -1,12 +1,9 @@
 #include<vector>
 #include "Events.hpp"
-
+#include "Game.hpp"
 
 int main()
 {
-	Events e;
-
-	std::string name = e.Introduction();
-	e.WakeUp(name);
-	e.TouchGrass(name);
+	Game game;
+	game.Start();
 }

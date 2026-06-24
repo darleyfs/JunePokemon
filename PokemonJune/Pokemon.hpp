@@ -58,6 +58,30 @@ public:
 		moves = _moves;
 	}
 
+	Type GetType1() {
+		return type1;
+	}
+
+	Type GetType2() {
+		return type2;
+	}
+
+	std::string GetName() {
+		return name;
+	}
+
+	int GetAttack() {
+		return attack;
+	}
+
+	int GetDefense() {
+		return defense;
+	}
+
+	int GetLevel() {
+		// TODO: Update this to be a member variable
+		return 5;
+	}
 
 	// Get a Move
 
