@@ -58,6 +58,14 @@ public:
 		moves = _moves;
 	}
 
+	Type GetType1() {
+		return type1;
+	}
+
+	Type GetType2() {
+		return type2;
+	}
+
 
 	// Get a Move
 
