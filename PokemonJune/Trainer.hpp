@@ -17,4 +17,8 @@ public:
 		name = _name;
 		team = _team;
 	}
+
+	std::string GetName() {
+		return name;
+	}
 };
